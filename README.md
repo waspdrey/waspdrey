@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=720&height=70&lines=Hi%2C+I'm+Waspdrey;Backend+%26+Full-Stack+Engineer;I+build+systems+that+run+in+the+real+world" alt="Waspdrey" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&height=70&lines=Hi%2C+I'm+Waspdrey;Backend+%26+Full-Stack+Engineer;I+build+systems+that+run+in+the+real+world" alt="Waspdrey" />
 
 <p>
   <img src="https://img.shields.io/badge/Based_in-Accra%2C_Ghana-0d1117?style=flat-square&labelColor=161b22" alt="Based in Accra, Ghana" />
