@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Focus-Backend_%C2%B7_APIs_%C2%B7_Data-0d1117?style=flat-square&labelColor=161b22" alt="Focus: backend, APIs, data" />
   <img src="https://img.shields.io/badge/Open_source-SwarmAuth-0d1117?style=flat-square&labelColor=161b22&logo=github" alt="Open source: SwarmAuth" />
   <a href="https://www.linkedin.com/in/kelvinlaryea"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=flat-square&labelColor=161b22&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:laryeakelvin18@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&labelColor=161b22&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -111,5 +112,6 @@ A backend for managing land survey and certification work. It brought scattered 
 <br /><br />
 
 <a href="https://www.linkedin.com/in/kelvinlaryea"><img src="https://img.shields.io/badge/Let's_connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn" /></a>
+<a href="mailto:laryeakelvin18@gmail.com"><img src="https://img.shields.io/badge/Email-laryeakelvin18@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email laryeakelvin18@gmail.com" /></a>
 
 </div>
